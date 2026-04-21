@@ -1,0 +1,11 @@
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
+using JokeWebApplication.Data.Migrations;
+
+namespace JokeWebApplication.Data
+{
+    public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : IdentityDbContext(options)
+    {
+        public DbSet<JokeWebApplication.Data.Migrations.Jokes> Jokes { get; set; } = default!;
+    }
+}

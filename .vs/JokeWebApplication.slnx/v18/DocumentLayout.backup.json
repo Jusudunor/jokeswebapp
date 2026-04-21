@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\data\\migrations\\20260402100957_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\data\\migrations\\20260402100957_initialsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\data\\migrations\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\data\\migrations\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\models\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\models\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\views\\jokes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\views\\jokes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|c:\\users\\jusu\\source\\repos\\jokewebapplication\\jokewebapplication\\views\\jokes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CBAB19B-EC38-5054-6D2F-C0D62604A60E}|JokeWebApplication\\JokeWebApplication.csproj|solutionrelative:jokewebapplication\\views\\jokes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Views\\Jokes\\Index.cshtml",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Views\\Jokes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Views\\Jokes\\Index.cshtml",
+              "RelativeToolTip": "JokeWebApplication\\Views\\Jokes\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAIBJwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:10:28.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Views\\Jokes\\Details.cshtml",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Views\\Jokes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Views\\Jokes\\Details.cshtml",
+              "RelativeToolTip": "JokeWebApplication\\Views\\Jokes\\Details.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAIBJwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:10:13.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Models\\Comment.cs",
+              "RelativeToolTip": "JokeWebApplication\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:08:20.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Jokes.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Models\\Jokes.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Models\\Jokes.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Models\\Jokes.cs",
+              "RelativeToolTip": "JokeWebApplication\\Models\\Jokes.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAEBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:08:12.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JokesController.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Controllers\\JokesController.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Controllers\\JokesController.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Controllers\\JokesController.cs",
+              "RelativeToolTip": "JokeWebApplication\\Controllers\\JokesController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAiwM8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:07:37.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260402100957_initialsetup.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\Migrations\\20260402100957_initialsetup.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Data\\Migrations\\20260402100957_initialsetup.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\Migrations\\20260402100957_initialsetup.cs",
+              "RelativeToolTip": "JokeWebApplication\\Data\\Migrations\\20260402100957_initialsetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:09:57.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "JokeWebApplication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:04:31.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Jokes.cs",
+              "DocumentMoniker": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\Migrations\\Jokes.cs",
+              "RelativeDocumentMoniker": "JokeWebApplication\\Data\\Migrations\\Jokes.cs",
+              "ToolTip": "C:\\Users\\Jusu\\source\\repos\\JokeWebApplication\\JokeWebApplication\\Data\\Migrations\\Jokes.cs",
+              "RelativeToolTip": "JokeWebApplication\\Data\\Migrations\\Jokes.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAEBVwAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:01:05.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

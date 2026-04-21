@@ -1,0 +1,10 @@
+﻿namespace JokeWebApplication.Models
+{
+    public class Jokes
+    {
+        public string Id { get; set; }
+        public string JokesQuestion { get; set; }
+        public string JokesAnswer { get; set; }
+        public string Profile { get; set; }
+    }
+}

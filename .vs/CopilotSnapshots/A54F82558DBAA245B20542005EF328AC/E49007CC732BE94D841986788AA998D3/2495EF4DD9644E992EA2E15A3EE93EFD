@@ -1,0 +1,82 @@
+﻿@model JokeWebApplication.Models.Jokes
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Jokes</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.JokesQuestion)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.JokesQuestion)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.JokesAnswer)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.JokesAnswer)
+        </dd>
+        <dt class = "col-sm-2">
+            Likes
+        </dt>
+        <dd class = "col-sm-10">
+            @Model.Likes
+            <form asp-action="Like" method="post" style="display:inline">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <button type="submit" class="btn btn-link">👍</button>
+            </form>
+            <form asp-action="Dislike" method="post" style="display:inline">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <button type="submit" class="btn btn-link">👎</button>
+            </form>
+            @Model.Dislikes
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>
+
+<hr />
+<h4>Comments</h4>
+<div>
+    @if (Model.Comments != null && Model.Comments.Any())
+    {
+        <ul class="list-group">
+            @foreach (var c in Model.Comments.OrderByDescending(x => x.CreatedAt))
+            {
+                <li class="list-group-item">
+                    <strong>@c.AuthorEmail</strong> <small class="text-muted">@c.CreatedAt.ToLocalTime()</small>
+                    <div>@c.Content</div>
+                </li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>No comments yet.</p>
+    }
+</div>
+
+@if (User.Identity?.IsAuthenticated ?? false)
+{
+    <form asp-action="AddComment" method="post" class="mt-3">
+        <input type="hidden" name="jokeId" value="@Model.Id" />
+        <div class="form-group">
+            <label for="content">Add a comment</label>
+            <textarea name="content" class="form-control" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary mt-2">Submit</button>
+    </form>
+}
+else
+{
+    <p><a asp-area="" asp-controller="Account" asp-action="Login">Log in</a> to add a comment.</p>
+}
